@@ -1,0 +1,9 @@
+{
+  "users": {},
+  "admins": [
+    123456789
+  ],
+  "settings": {
+    "maintenance": false
+  }
+}
